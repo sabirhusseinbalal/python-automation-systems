@@ -1,24 +1,45 @@
-### python-automation-systems | In Progress...
+# Automation Systems & Bots
 
-This repository is part of a structured Python learning roadmap,
-progressing from beginner to advanced real-world projects.
+## Description
 
-## 📌 Planned Projects
+This repository is part of my beginner Python roadmap.
 
-01. [Telegram Bot with Commands](https://github.com/sabirhusseinbalal/python-automation-systems/tree/main/01_telegram_bot/)
-02. [Discord Bot with Python](https://github.com/sabirhusseinbalal/python-automation-systems/tree/main/02_discord_bot/)	
-03. [Email Sender](https://github.com/sabirhusseinbalal/python-automation-systems/tree/main/03_email_sender/)	
-04. [Schedule Backup System](https://github.com/sabirhusseinbalal/python-automation-systems/tree/main/04_scheduled_backup_system/)
-05. [Folder Watcher](https://github.com/sabirhusseinbalal/python-automation-systems/tree/main/05_folder_watcher/)
-06. [Automated Report Generator](https://github.com/sabirhusseinbalal/python-automation-systems/tree/main/06_automated_report_generator/)
-07. [Cron Job Manager](https://github.com/sabirhusseinbalal/python-automation-systems/tree/main/07_cron_job_manager/)
-08. [Social Media Auto Poster (API-based)](https://github.com/sabirhusseinbalal/python-automation-systems/tree/main/08_social_media_auto_poster/)
+In this group, I focused on building automation tools that run real tasks —
+sending emails, running bots, scheduling backups, watching folders, generating
+reports, and posting to social media through APIs.
+
+---
+
+## Projects
+
+01. **[Telegram Bot with Commands](01_telegram_bot/)** – Bot with commands, replies, and simple messages.
+02. **[Discord Bot with Python](02_discord_bot/)** – Discord bot with commands and events.
+03. **[Email Sender](03_email_sender/)** – Send emails through SMTP.
+04. **[Scheduled Backup System](04_scheduled_backup_system/)** – Automatically back up folders on a schedule.
+05. **[Folder Watcher](05_folder_watcher/)** – Detect file changes in a folder and react to them.
+06. **[Automated Report Generator](06_automated_report_generator/)** – Generate and save reports.
+08. **[Cron Job Manager](08_cron_job_manager/)** – Register, list, remove, and run scheduled jobs.
+09. **[Social Media Auto Poster (API-based)](09_social_media_auto_poster/)** – Schedule and post to Mastodon via its REST API.
+
+---
 
 ### Clone the repository using the command:
    ```bash
    git clone https://github.com/Sabirhusseinbalal/python-automation-systems.git
    ```
 
+---
+
+### Notes
+- These projects were built for learning purposes.
+- Each project was created step by step while learning Python.
+- The focus is on structure and reliability, not on production scale.
+- Several projects are simplified versions of real tools, but they demonstrate
+the same core ideas: input, storage, scheduling, error handling, logging.
+- The social media poster is the final capstone — it combines every idea from
+the previous projects into one API-based system.
+
+---
 
 ## 🐍 Python Projects Roadmap – From Basics to Advanced.
 1. [Python Basics – Mini Projects](https://github.com/sabirhusseinbalal/python-basics-mini-projects)
