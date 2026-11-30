@@ -35,7 +35,7 @@ every attempt to a history file. Scheduled posts run on APScheduler.
 ## Project Structure
 
 ```text
-09_social_media_auto_poster/
+08_social_media_auto_poster/
 ├── main.py
 ├── config.py
 ├── api_client.py
@@ -82,4 +82,3 @@ python main.py -h
 python main.py post-now -h
 ```
 
-**Note:** This is a beginner-level project.
