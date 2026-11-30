@@ -11,12 +11,8 @@ progressing from beginner to advanced real-world projects.
 04. [Schedule Backup System](https://github.com/sabirhusseinbalal/python-automation-systems/tree/main/04_scheduled_backup_system/)
 05. [Folder Watcher](https://github.com/sabirhusseinbalal/python-automation-systems/tree/main/05_folder_watcher/)
 06. [Automated Report Generator](https://github.com/sabirhusseinbalal/python-automation-systems/tree/main/06_automated_report_generator/)
-07. [File Processing Pipeline_Bot](https://github.com/sabirhusseinbalal/python-automation-systems/tree/main/07_file_processing_pipeline_bot/) | unfinished
-08. [Cron Job Manager](https://github.com/sabirhusseinbalal/python-automation-systems/tree/main/08_cron_job_manager/)
-   
-   — Final Capstone
-   
-   09. Social Media Auto Poster (API-based)
+07. [Cron Job Manager](https://github.com/sabirhusseinbalal/python-automation-systems/tree/main/07_cron_job_manager/)
+08. [Social Media Auto Poster (API-based)](https://github.com/sabirhusseinbalal/python-automation-systems/tree/main/08_social_media_auto_poster/)
 
 ### Clone the repository using the command:
    ```bash
