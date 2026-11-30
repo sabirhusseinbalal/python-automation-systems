@@ -31,7 +31,7 @@ It loads registered jobs from a JSON file, runs each task on its configured cron
 ## Project Structure
 
 ```text
-08_cron_job_manager/
+07_cron_job_manager/
 ├── main.py
 ├── config.py
 ├── storage.py
