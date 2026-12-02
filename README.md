@@ -41,7 +41,7 @@ the previous projects into one API-based system.
 
 ---
 
-## 🐍 Python Projects Roadmap – From Basics to Advanced.
+## 🐍 Python Projects Roadmap – For Beginners.
 1. [Python Basics – Mini Projects](https://github.com/sabirhusseinbalal/python-basics-mini-projects)
 2. [File & Folder Automation](https://github.com/sabirhusseinbalal/python-file-system-automation)
 3. [Web, Network & API Automation](https://github.com/sabirhusseinbalal/python-web-network-projects)
@@ -49,4 +49,3 @@ the previous projects into one API-based system.
 5. [Security, Encryption & Utilities](https://github.com/sabirhusseinbalal/python-security-utilities)
 6. [CLI, GUI & Small Apps](https://github.com/sabirhusseinbalal/python-cli-gui-apps)
 7. 👉 **Automation Systems & Bots**
-8. [Advanced Python Project](https://github.com/sabirhusseinbalal/python-advanced-project)
