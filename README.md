@@ -18,8 +18,8 @@ reports, and posting to social media through APIs.
 04. **[Scheduled Backup System](04_scheduled_backup_system/)** – Automatically back up folders on a schedule.
 05. **[Folder Watcher](05_folder_watcher/)** – Detect file changes in a folder and react to them.
 06. **[Automated Report Generator](06_automated_report_generator/)** – Generate and save reports.
-08. **[Cron Job Manager](08_cron_job_manager/)** – Register, list, remove, and run scheduled jobs.
-09. **[Social Media Auto Poster (API-based)](09_social_media_auto_poster/)** – Schedule and post to Mastodon via its REST API.
+08. **[Cron Job Manager](07_cron_job_manager/)** – Register, list, remove, and run scheduled jobs.
+09. **[Social Media Auto Poster (API-based)](08_social_media_auto_poster/)** – Schedule and post to Mastodon via its REST API.
 
 ---
 
